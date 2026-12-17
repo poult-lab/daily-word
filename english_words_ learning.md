@@ -2476,7 +2476,7 @@ a more flexible approach.
 
 
 
-#### 2020/01/21.17
+#### 2020/01/21.16
 
 01.crab  [kræb]
 
@@ -2558,29 +2558,25 @@ Explain: You fork out for sth more unwillingly than you shell out for sth.
 
 
 
-10.exclusive  [ɪkˈskluːsɪv] 
+10.lap /læp/
 
-[adj] The hotel has exclusive access to the beach.
+[n] There's only one seat so you'll have to sit on my lap .
 
-"only to be used by one particular person or group; only given to one particular person or group"
+"the top part of your legs that forms a flat surface when you are sitting down"
 
-[adj] He belongs to an exclusive club.
+[n] The Korean government and corporations, in the meantime, traveled the equivalent of 495 laps around the Earth for 509 days to appeal for one vote from each of the 182 BIE member countries. 
 
-"not very willing to allow new people to become members, especially if they are from a lower social class"
+"one journey from the beginning to the end of a track used for running, etc."
 
-[adj] an exclusive hotel.
+[n] We've nearly finished. We're on the last lap ."a section of a journey, or of a piece of work, etc."
 
-"of a high quality and expensive and therefore not often bought or used by most people"
+[v] {(of water 水) } The waves lapped around our feet.
 
-[adj] The two options are not mutually exclusive (= you can have them both) .
+"to touch sth gently and regularly, often making a soft sound"
 
-"not able to exist or be a true statement at the same time as sth else"
+[v] {aniamal} The cat lapped milk from a dish.
 
-[adj] {~ of sb/sth}The price is for accommodation only, exclusive of meals. 
-
-"not including sb/sth"
-
-[adj] "an item of news or a story about famous people that is published in only one newspaper or magazine"
+"When an animal **laps** a drink, it uses short quick movements of its tongue to take liquid up into its mouth."
 
 
 
@@ -2629,28 +2625,6 @@ Explain: You fork out for sth more unwillingly than you shell out for sth.
 [noun] The music business marries art and commerce. 
 
 "trade, especially between countries; the buying and selling of goods and services"
-
-
-
-17.lap /læp/
-
-[n] There's only one seat so you'll have to sit on my lap .
-
-"the top part of your legs that forms a flat surface when you are sitting down"
-
-[n] The Korean government and corporations, in the meantime, traveled the equivalent of 495 laps around the Earth for 509 days to appeal for one vote from each of the 182 BIE member countries. 
-
-"one journey from the beginning to the end of a track used for running, etc."
-
-[n] We've nearly finished. We're on the last lap ."a section of a journey, or of a piece of work, etc."
-
-[v] {(of water 水) } The waves lapped around our feet.
-
-"to touch sth gently and regularly, often making a soft sound"
-
-[v] {aniamal} The cat lapped milk from a dish.
-
-"When an animal **laps** a drink, it uses short quick movements of its tongue to take liquid up into its mouth."
 
 
 
@@ -14791,7 +14765,7 @@ D[adj] a freckled face/schoolgirl.
 
 
 
-#### 2020/11/14.06
+#### 2020/11/14.03
 
 01.mindful of  [ˈmaɪndfl]
 
@@ -14811,49 +14785,11 @@ D[adj] a freckled face/schoolgirl.
 
 
 
-03.closure  [ˈkləʊʒə(r)]
-
-[noun] factory closures."the situation when a **factory, school, hospital**, etc. shuts permanently"
-
-[noun] "the temporary closing of a road or bridge"
-
-[noun] The conviction of their son's murderer helped to give them a sense of closure.
-
-"the feeling that a difficult or an unpleasant experience has come to an end or been dealt with in an acceptable way"
-
-
-
-04.whiny [ˈwaɪni]
+03.whiny [ˈwaɪni]
 
 [adj] It would be less **whiny** and more appreciative.
 
 "Whiny means annoyingly complaining, especially in a high-pitched voice."
-
-
-
-05.anonymous  [əˈnɒnɪməs] [əˈnɑːnɪməs] 
-
-[adj] {of a person} an anonymous donor."with a name that is not known or that is not made public"
-
-[adj] an anonymous letter."written, given, made, etc. by sb who does not want their name to be known or made public"
-
-[adj] long stretches of dull and anonymous countryside. "without any unusual or interesting features"
-
-
-
-06.anonymity /ˌænəˈnɪməti/
-
-[n] For the sake of anonymity, authors must omit acknowledgements in the review copy. They can be added later when you prepare the final copy. 
-
-"the state of remaining unknown to most other people"
-
-
-
-
-
-
-
-
 
 
 
@@ -18213,7 +18149,7 @@ The hunt is on for a suitable candidate.
 
 
 
-#### 20210208.28
+#### 20210208.27
 
 01.injection  [ɪnˈdʒekʃn] 
 
@@ -18492,12 +18428,6 @@ I have been fortunate enough to visit many parts of the world as a lecturer.
 [noun] Money will be crucial to the accomplishment of our objectives.
 
 "the successful completing of sth"
-
-
-
-28.expatriate  [ˌeksˈpeɪtriət]
-
-[noun] American expatriates in Paris. "a person living in a country that is not their own" -expat-
 
 
 
@@ -19408,7 +19338,7 @@ I have a tendency to talk too much when I'm nervous.
 
 
 
-#### 20210305.03
+#### 20210305.02
 
 01.predominantly  [prɪˈdɒmɪnəntli]  [prɪˈdɑːmɪnəntli] 
 
@@ -19426,15 +19356,7 @@ With youth unemployment at a record, the Communist Party is trying to reset expe
 
 
 
-03.niche  [niːʃ] 
 
-[noun] He eventually found his niche in sports journalism.
-
-"a comfortable or suitable role, job, way of life, etc."
-
-[noun] They spotted a niche in the market, with no serious competition.
-
-"an opportunity to sell a particular product to a particular group of people"
 
 
 
@@ -25624,15 +25546,13 @@ This function is easily defined as **the ratio between the hyperbolic sine and t
 
 
 
-#### 2021/10/05.05
+#### 2021/10/05.04
 
-01.outage   [ˈaʊtɪdʒ]
+01.mace [meɪs] 
 
-[noun] {NAmE} Facebook, WhatsApp and Instagram have been hit by an outage lasting around six hours.
+[noun] There is a man behind your curtain. I have a mace in my purse.
 
-"a period of time when the supply of electricity, etc. is not working"
-
-{in BRIT, 用power cut}
+"**Mace** is a substance that causes tears and sickness, and that is used in sprays as a defence against rioters or attackers."
 
 
 
@@ -25657,18 +25577,6 @@ This function is easily defined as **the ratio between the hyperbolic sine and t
 [noun] The policeman grabbed the rioter and twisted his arm behind his back.
 
 "troublemaker who participates in a violent disturbance of the peace"
-
-
-
-05.mace [meɪs] 
-
-[noun] There is a man behind your curtain. I have a mace in my purse.
-
-"**Mace** is a substance that causes tears and sickness, and that is used in sprays as a defence against rioters or attackers."
-
-
-
-
 
 
 
@@ -28954,17 +28862,9 @@ D[adv] riskiness
 
 
 
-#### 02/25.02
+#### 02/25.01
 
-01.aggressor  [əˈɡresər] 
-
-[noun] They have been the aggressors in this conflict.
-
-"The **aggressor** in a fight or battle is the person, group, or country that starts it."
-
-
-
-02.sanction  [ˈsæŋkʃn]
+01.sanction  [ˈsæŋkʃn]
 
 [noun] {~ (against sb)} Korea pledges to join international sanctions against Russia.
 
@@ -31571,17 +31471,13 @@ D[noun]  Bullying is a problem in many schools.
 
 
 
-#### 12/14.05
+#### 12/14.04
 
 01.interracial marriage  [ˌɪntəˈreɪʃl ˈmærɪdʒ] 
 
 [phrase] President Joe Biden signed into law landmark new federal protections for same-sex and interracial couples, capping both a personal and national evolution on an issue that’s enjoyed growing acceptance over the past decade.
 
 "Interracial marriage is **a marriage involving spouses who belong to different races or racialized ethnicities**."
-
-
-
-
 
 
 
@@ -31593,11 +31489,11 @@ D[noun]  Bullying is a problem in many schools.
 
 
 
-03.niche [niːʃ]
+03.extramarital /ˌekstrəˈmærɪtl/
 
-[noun] I think we have found a niche in the toy market...
+[adj] an extramarital affair./Allowing extramarital births.
 
-"an opportunity to sell a particular product to a particular group of people"
+"happening outside marriage"
 
 
 
@@ -31606,18 +31502,6 @@ D[noun]  Bullying is a problem in many schools.
 [adj] marital difficulties/breakdown. 
 
 "connected with marriage or with the relationship between a husband and wife"
-
-
-
-05.extramarital /ˌekstrəˈmærɪtl/
-
-[adj] an extramarital affair./Allowing extramarital births.
-
-"happening outside marriage"
-
-
-
-
 
 
 
@@ -37430,7 +37314,7 @@ In essence, the key difference between the two lies in their steadiness and inte
 
 
 
-#### 09/06.20
+#### 09/06.19
 
 01.lump it
 
@@ -37617,19 +37501,7 @@ complex 的意思为繁杂的
 
 
 
-19.remittance /rɪˈmɪtns/
-
-[n] Please return the completed form with your remittance.
-
-"a sum of money that is sent to sb in order to pay for sth"
-
-[n]  The mobile bank also plans to roll out an overseas remittance service during the second half of this year./To drive international expansion, Toss said it will leverage its most-used features, such as zero-fee remittance.
-
-"the act of sending money to sb in order to pay for sth" -payment-
-
-
-
-20.do away with /duː əˈweɪ wɪð/
+19.do away with /duː əˈweɪ wɪð/
 
 [pv] The long-range goal must be to do away with nuclear weapons altogether.
 
@@ -37951,7 +37823,7 @@ D[adv] The applicant has experience in teaching and, more relevantly, in industr
 
 01.critic /ˈkrɪtɪk/
 
-[n] research is just like cooking, we have to satisfy the food critic.
+[n] research is just like cooking, we have to satisfy the food critic./'Possible Love' wins more awards from US critics.
 
 "a person who expresses opinions about the good and bad qualities of books, music, etc."
 
@@ -39037,7 +38909,7 @@ D[noun] She is a designer of extraordinary **versatility**.
 
 
 
-#### 12/05.06
+#### 12/05.05
 
 01.nerve-wracking /nɜːrv ˈrækɪŋ/
 
@@ -39053,11 +38925,9 @@ D[noun] She is a designer of extraordinary **versatility**.
 
 
 
-03.hinder /ˈhɪndər/
+03.on-site /ɒn saɪt/ /ɑːn saɪt/
 
-[v] a political situation that hinders economic growth.
-
-"to make it difficult for sb to do sth or sth to happen" -hamper-
+[adj] Remote workers said they work over 40 hours per week, 43 percent more than on-site workers do. "taking place or located at the site"
 
 
 
@@ -39072,12 +38942,6 @@ D[noun] She is a designer of extraordinary **versatility**.
 05.allotment /əˈlɑːtmənt/
 
 [n] "an amount of sth that sb is given or allowed to have; the process of giving sth to sb"
-
-
-
-06.on-site /ɒn saɪt/ /ɑːn saɪt/
-
-[adj] Remote workers said they work over 40 hours per week, 43 percent more than on-site workers do. "taking place or located at the site"
 
 
 
@@ -56978,7 +56842,7 @@ D[adj] skewed statistics."not accurate or correct" -distorted-
 
 01.doomsday /ˈduːmzdeɪ/
 
-[n] Iran’s foreign minister says Tehran ready for ‘doomsday’ war with U.S., but leaves diplomacy on the table.
+[n] Iran’s foreign minister says Tehran ready for ‘doomsday’ war with U.S., but leaves diplomacy on the table./**Avengers: Doomsday**
 
 "the last day of the world when Christians believe that everyone will be judged by God"
 
@@ -57855,7 +57719,7 @@ In addition to its low overhead, `tqdm` uses smart algorithms to predict the rem
 
 
 
-#### 11/25
+#### 11/25.03
 
 01.toast [təʊst] 
 
@@ -57891,11 +57755,251 @@ In addition to its low overhead, `tqdm` uses smart algorithms to predict the rem
 
 [noun] Club members will be given priority. "the most important place among various things that have to be done or among a group of people"
 
-[noun] Education is a top priority./As a South Korean youngster who already finished mandatory military service, learning English is my number one priority./Yoon says coding should be given priority in children's education./Education is a top priority./Sen. Kevin Cramer on Nvidia fallout: *National security remains the top priority for me*. 
+[noun] Education is a top priority./As a South Korean youngster who already finished mandatory military service, learning English is my number one priority./Yoon says coding should be given priority in children's education./Education is a top priority./Sen. Kevin Cramer on Nvidia fallout: *National security remains the top priority for me*. /Kim Jong-un calls China ties North Korea's 'top foreign policy priority'.
 
 "something that you think is more important than other things and should be dealt with first"
 
 
+
+#### 11/27.08
+
+01.at the helm /helm/
+
+[n] Jensen Huang is back at the helm of [Nvidia](https://www.cnbc.com/quotes/NVDA/) — and Denny’s has a booth waiting for him.
+
+"in charge of an organization, project, etc."
+
+
+
+02.booth /buːθ/
+
+[n] ‘Your booth is waiting’: Denny’s welcomes Jensen Huang back as Nvidia CEO.
+
+"a place to sit in a restaurant which consists of two long seats with a table between them"
+
+
+
+03.predate /ˌpriːˈdeɪt/
+
+[v] Huang’s ties to Denny’s predate Nvidia’s founding, as he once worked at the restaurant chain.
+
+"If you say that one thing predated another, you mean that the first thing happened or existed some time before the second thing."
+
+
+
+04.commemorative /kəˈmeməreɪtɪv/
+
+[adj] The diner chain said it had restored a commemorative plaque marking Nvidia’s birthplace after learning its removal on Nov. 13.
+
+"intended to help people remember and respect an important person or event in the past"
+
+
+
+05.plaque /plæk/
+
+[n] The plaque marks the booth at a Denny’s restaurant in Silicon Valley, California, where Huang and his co-founders [discussed](https://blogs.nvidia.com/blog/nvidia-dennys-trillion/) the idea for Nvidia, which was founded in 1993.
+
+"a flat piece of stone, metal, etc., usually with a name and dates on, attached to a wall in memory of a person or an event"
+
+
+
+06.learn /lɜːrn/
+
+[v] The restaurant chain said it learned on Nov. 13, a day after Huang’s [resignation](https://www.cnbc.com/2026/11/12/nvidia-jensen-huang-ceo-live-updates.html), that the plaque had been removed.
+
+"to become aware of sth by hearing about it from sb else"
+
+
+
+07.aggressor  [əˈɡresər] 
+
+[noun] They have been the aggressors in this conflict./"When you try to be very neutral with the aggressor... it means you support victims and you support also aggressor. It's not right," he said.
+
+"The **aggressor** in a fight or battle is the person, group, or country that starts it."
+
+
+
+08.hinder /ˈhɪndər/
+
+[v] a political situation that hinders economic growth./However, analysts warned that long-term growth may be hindered by tariffs and social media.
+
+"to make it difficult for sb to do sth or sth to happen" -hamper-
+
+
+
+#### 11/30.01
+
+01.closure  [ˈkləʊʒə(r)]
+
+[noun] factory closures."the situation when a **factory, school, hospital**, etc. shuts permanently"
+
+[noun] The report follows days of speculation that a trip was imminent, fueled by closures and movement restrictions reported in Dandong, the Chinese border city that serves as the main crossing point for North Korean leaders traveling by train.
+
+"the temporary closing of a road or bridge"
+
+[noun] The conviction of their son's murderer helped to give them a sense of closure.
+
+"the feeling that a difficult or an unpleasant experience has come to an end or been dealt with in an acceptable way"
+
+
+
+#### 12/02.05
+
+01.low-key /ˌloʊ ˈkiː/
+
+[adj] Warren Buffett, the low-key billionaire behind Berkshire Hathaway who followed a steadfast, no-nonsense investment strategy to become one of the world’s wealthiest people and encouraged the super-rich to give more to society through charity and taxes, died Tuesday, according to Berkshire Hathaway. He was 96.
+
+"not intended to attract a lot of attention"
+
+
+
+02.philanthropist /fɪˈlænθrəpɪst/
+
+[n] Warren Buffett, Berkshire Hathaway's 'Oracle of Omaha' and billionaire philanthropist, dies at 96.
+
+"a rich person who helps the poor and those in need, especially by giving money"
+
+
+
+03.oracle /ˈɔːrəkl/
+
+[n] My sister's the oracle on investment matters.
+
+"a person or book that gives valuable advice or information"
+
+[n] "(in ancient Greece) the advice or information that the gods gave, which often had a hidden meaning"
+
+
+
+04.harmonize /ˈhɑːrmənaɪz/
+
+[v] "to make systems or rules similar in different countries or organizations"
+
+
+
+05.sage /seɪdʒ/
+
+[n] Warren Buffett, the billionaire sage of investing, dies at age 96.
+
+"a very wise person"
+
+
+
+#### 12/03.01
+
+01.formality /fɔːrˈmæləti/
+
+[n] He already knows he has the job so the interview is a mere formality.
+
+"a thing that you must do as part of an official process, but which has little meaning and will not affect what happens"
+
+[n] to go through all the formalities necessary in order to get a gun licence.
+
+"a thing that you must do as a formal or official part of a legal process, a social situation, etc."
+
+
+
+#### 12/13.01
+
+01.niche  [niːʃ] 
+
+[noun] He eventually found his niche in sports journalism.
+
+"a comfortable or suitable role, job, way of life, etc."
+
+[noun] They spotted a niche in the market, with no serious competition./I think we have found a niche in the toy market.../[IShowSpeed](https://www.google.com/search?kgmid=%2Fg%2F11q30y4rz0&q=speed+said+find+your+niche+ishowspeed) shared on *Aspire with Emma Grede* that **finding your niche** is his second rule for making it as a creator—right after putting in consistent reps and before getting comfortable with your fans.
+
+"an opportunity to sell a particular product to a particular group of people"
+
+
+
+#### 12/14.02
+
+01.exclusive  [ɪkˈskluːsɪv] 
+
+[adj] The hotel has exclusive access to the beach./Now may be the “cheapest time to buy” South Korean stocks, President Lee Jae Myung told CNBC in an exclusive interview.
+
+"only to be used by one particular person or group; only given to one particular person or group"
+
+[adj] He belongs to an exclusive club.
+
+"not very willing to allow new people to become members, especially if they are from a lower social class"
+
+[adj] an exclusive hotel.
+
+"of a high quality and expensive and therefore not often bought or used by most people"
+
+[adj] The two options are not mutually exclusive (= you can have them both) .
+
+"not able to exist or be a true statement at the same time as sth else"
+
+[adj] {~ of sb/sth}The price is for accommodation only, exclusive of meals. 
+
+"not including sb/sth"
+
+[adj] "an item of news or a story about famous people that is published in only one newspaper or magazine"
+
+
+
+02.compact /ˈkɑːmpækt , kəmˈpækt/
+
+[adj] a compact camera.
+
+"smaller than is usual for things of the same kind"
+
+[v] compacting conversation history.
+
+"to press sth together firmly"
+
+
+
+#### 12/15.01
+
+01.outage   [ˈaʊtɪdʒ]
+
+[noun] {NAmE} Facebook, WhatsApp and Instagram have been hit by an outage lasting around six hours./India's biggest airline cancels more than 200 flights after Microsoft outage.
+
+"a period of time when the supply of electricity, etc. is not working"
+
+{in BRIT, 用power cut}
+
+
+
+#### 12/17
+
+01.remittance /rɪˈmɪtns/
+
+[n] Please return the completed form with your remittance.
+
+"a sum of money that is sent to sb in order to pay for sth"
+
+[n]  The mobile bank also plans to roll out an overseas remittance service during the second half of this year./To drive international expansion, Toss said it will leverage its most-used features, such as zero-fee remittance./A **remittance** is money sent to another person or party—most commonly transferred across borders by migrant workers or expats to support family back home, or sent as a payment in business.
+
+"the act of sending money to sb in order to pay for sth" -payment-
+
+
+
+02.expatriate  [ˌeksˈpeɪtriət]
+
+[noun] American expatriates in Paris. "a person living in a country that is not their own" -expat-
+
+
+
+03.anonymous  [əˈnɒnɪməs] [əˈnɑːnɪməs] 
+
+[adj] {of a person} an anonymous donor."with a name that is not known or that is not made public"
+
+[adj] an anonymous letter."written, given, made, etc. by sb who does not want their name to be known or made public"
+
+[adj] long stretches of dull and anonymous countryside. "without any unusual or interesting features"
+
+
+
+04.anonymity /ˌænəˈnɪməti/
+
+[n] For the sake of anonymity, authors must omit acknowledgements in the review copy. They can be added later when you prepare the final copy./Huang made the new disclosure of his sexual relationships with the foreign nationals before the House Intelligence Committee, the people familiar said, requesting anonymity due to the closed-door meeting and sensitive nature of the testimony.  
+
+"the state of remaining unknown to most other people"
 
 
 
